@@ -1,0 +1,151 @@
+body{
+    background-color:rgb(51, 51, 51) ;
+}
+.container{
+    width: 100%;
+}
+.parent{
+    width: 100%;
+    /* border: 2px solid green; */
+    /* height: 100%; */
+}
+.resume{
+    width: 75%;
+    /* border: 2px solid blue; */
+    height: 100%;
+    margin-top: -10px;
+
+}
+.profile{
+    float: right;
+    /* border: 2px solid red; */
+    margin-top: -43px;
+    width: 24%;
+    height: 40px;
+}
+.profile button{
+    float: right;
+    margin-right: 100px;
+    margin: 8px;
+    /* width: 272px; */
+    width: 100%;
+    height: 30px;
+    border: none;
+    background-color: rgba(151, 151, 254, 0.904);
+    transition: 0.5s;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+.profile button:hover{
+    background-color: blue;
+    color: white;
+}
+.resume button{
+    float: right;
+    margin: 5px;
+    /* margin-left: -100px; */
+    /* width: 860px; */
+    width: 100%;
+    height: 30px;
+    border: none;
+    background-color: rgba(151, 151, 254, 0.904);
+    color: white;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.5s;
+}
+.resume button:hover{
+    background-color: blue;
+    color: white;
+}
+.profile2 img{
+    float: right;
+    margin-top: 35px;
+    margin-right:5px;
+    width: 271px;
+    height: 250px;
+    border-radius: 5pc;
+    transition: 1s;
+}
+/* .img{
+    border-radius: 10px;
+} */
+ .details2{
+    padding-right: 10px;
+    border: 2px solid rgba(151, 151, 254, 0.904);
+    margin-top: 100px;
+    width: 74%;
+    height: auto;
+    color: white;
+    border-radius: 5pc;
+ }
+ .details p{
+    font-size: 20px;
+    margin-left: 20px;
+ }
+
+
+    .contact-form{
+        margin-top: 100px;
+        height: 50px;
+    }
+    .contact-form button{
+        margin-top: 15px;
+       width: 100%;
+       height: 40px; 
+       border: none;
+       border-radius: 2pc;
+       background-color: rgba(151, 151, 254, 0.904);
+       font-size:15px;
+       font-weight: bold;
+       color: white;
+       transition: 0.5s;
+    }
+    .contact-form button:hover{
+        background: linear-gradient(to right,rgba(255, 0, 0, 0.639),rgba(0, 0, 255, 0.645),rgba(255, 0, 0, 0.664));
+    }
+ #contact{
+    margin-top: 100px;
+}
+
+.form{
+    padding: 20px;
+    border: 2px solid rgb(198, 0, 168);
+    border-radius: 4pc;
+    height: 330px;
+    margin: 40px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    display: none;
+}
+
+input{
+    margin-bottom: 20px;
+    width: 450px;
+    height: 30px;
+    border-radius:10px ;
+    background-color: #007bff41;
+    border: none;
+    color: blanchedalmond;
+}
+
+input:active{
+    background-color: rgba(0, 0, 255, 0.149);
+}
+#btn{
+    width: 225px;
+    height: 30px;
+    border-radius:10px ;
+    border: none;
+    color: rgb(255, 255, 255);
+    background: w#007bff75;
+    font-weight: bold;
+    transition: 0.6s;
+}
+#btn:hover{
+    
+    background: linear-gradient(to right ,rgba(255, 0, 0, 0.515),rgba(0, 0, 255, 0.474));
+}
